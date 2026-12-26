@@ -1,0 +1,10 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+sqlalchemy>=2.0.30
+pydantic>=2.7.0
+python-multipart>=0.0.9
+python-dotenv>=1.0.1
+# Optional live AI (uncomment when GEMINI_API_KEY is configured):
+# google-genai>=1.0.0
+# Optional Postgres/Supabase driver (uncomment when switching DATABASE_URL to Postgres):
+# psycopg[binary]>=3.2.0
